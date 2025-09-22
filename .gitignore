@@ -1,0 +1,60 @@
+# Build Folders
+bin/
+obj/
+out/
+
+# Visual Studio temporary files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# NuGet Packages
+*.nupkg
+packages/
+.nuget/
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+
+# Recycle Bin used by Windows Explorer
+$RECYCLE.BIN/
+
+# Log files
+*.log
+
+# DotCover
+*.dotCover
+
+# Coverage results
+*.coverage
+*.coveragexml
+
+# TFS
+$tf/
+
+# StyleCop
+StyleCopReport.xml
+
+# Mono Auto Generated Files
+mono_crash.*
+
+# Entity Framework
+*.edmx.sql
